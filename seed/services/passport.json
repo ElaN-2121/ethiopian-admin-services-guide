@@ -1,0 +1,139 @@
+{
+  "slug": "passport",
+  "nameEn": "Passport (new Ethiopian passport)",
+  "nameAm": "ፓስፖርት",
+  "category": "Travel documents",
+  "status": "active",
+  "summaryEn": "How to obtain a new Ethiopian passport: register and book an appointment online, pay within 3 hours, then attend the chosen Immigration and Citizenship Service office on your appointment day with original documents to give fingerprints and a photo.",
+  "summaryAm": null,
+  "requiredDocuments": [
+    {
+      "nameEn": "Authenticated birth certificate (applicants under 40 years old)",
+      "nameAm": "የተረጋገጠ የልደት የምስክር ወረቀት (ከ40 ዓመት በታች ከሆኑ)",
+      "note": "Bring the original on your appointment day."
+    },
+    {
+      "nameEn": "Renewed Kebele ID",
+      "nameAm": "የታደሰ ቀበሌ መታወቂያ",
+      "note": "If your ID is temporary, you also need a supporting letter from the Kebele that issued it. Bring the original on your appointment day."
+    },
+    {
+      "nameEn": "Printed online application and appointment confirmation",
+      "nameAm": "ያመለከቱበት ፕሪንት አውት",
+      "note": "Created when you register at www.ethiopianpassportservices.gov.et. Bring it on your appointment day."
+    }
+  ],
+  "fees": [
+    {
+      "label": "New passport or renewal",
+      "amountEtb": 5000,
+      "note": "Council of Ministers Regulation No. 550/2024, in effect since August 7, 2024. Reported by law-firm and news sources, not on the ICS page. Confirm with ICS."
+    },
+    {
+      "label": "Replacement of a lost passport",
+      "amountEtb": 13000,
+      "note": "Same regulation and sources."
+    },
+    {
+      "label": "Expedited issuance, 5 days",
+      "amountEtb": 20000,
+      "note": "Same regulation and sources."
+    },
+    {
+      "label": "Expedited issuance, 2 days",
+      "amountEtb": 25000,
+      "note": "Same regulation and sources."
+    },
+    {
+      "label": "Renewal with name and picture change",
+      "amountEtb": 12500,
+      "note": "Reported by two law-firm summaries of the regulation."
+    }
+  ],
+  "processingTime": "Standard processing time is not stated on the ICS page. Expedited options: 2 days or 5 days (see fees).",
+  "steps": [
+    {
+      "order": 1,
+      "textEn": "Prepare your documents: an authenticated birth certificate (if you are under 40) and a renewed Kebele ID.",
+      "textAm": null
+    },
+    {
+      "order": 2,
+      "textEn": "Register online at www.ethiopianpassportservices.gov.et and choose the immigration office and appointment date.",
+      "textAm": null
+    },
+    {
+      "order": 3,
+      "textEn": "Pay with your chosen payment method within 3 hours of completing the online application.",
+      "textAm": null
+    },
+    {
+      "order": 4,
+      "textEn": "Print the appointment confirmation.",
+      "textAm": null
+    },
+    {
+      "order": 5,
+      "textEn": "On your appointment date only, go in person to the immigration office you chose, with the original Kebele ID, the original birth certificate and the printout. You give your fingerprints and photo there.",
+      "textAm": null
+    }
+  ],
+  "office": {
+    "nameEn": "Immigration and Citizenship Service (ICS), branch chosen during online booking",
+    "nameAm": "የኢሚግሬሽንና ዜግነት አገልግሎት",
+    "address": null,
+    "city": "Addis Ababa",
+    "subcity": null,
+    "location": null,
+    "hoursNote": "ICS free call line: 8133."
+  },
+  "source": {
+    "title": "ICS: How to Obtain a New Ethiopian Passport (published Feb 26, 2025)",
+    "url": "https://ics.gov.et/information/how-to-obtain-a-new-ethiopian-passport/"
+  },
+  "lastVerified": "2026-12-18",
+  "verified": false,
+  "_research": {
+    "researchedOn": "2026-12-18",
+    "researchedBy": "AI research draft (Claude). A team member must confirm against the responsible office before setting verified to true.",
+    "confidence": {
+      "documents": "high (official ICS page)",
+      "steps": "high (official ICS page)",
+      "fees": "medium (secondary sources quoting Regulation 550/2024)",
+      "office": "low (branch address not found)"
+    },
+    "sources": [
+      {
+        "type": "official",
+        "title": "ICS: How to Obtain a New Ethiopian Passport",
+        "url": "https://ics.gov.et/information/how-to-obtain-a-new-ethiopian-passport/",
+        "usedFor": "documents, steps"
+      },
+      {
+        "type": "secondary",
+        "title": "DM Ethio Lawyers: new fee structure (Regulation 550/2024)",
+        "url": "https://dmethiolawyers.com/2025/03",
+        "usedFor": "new passport 5,000 and lost passport 13,000"
+      },
+      {
+        "type": "secondary",
+        "title": "Shega: Ethiopia revises passport fees",
+        "url": "https://shega.co/news/ethiopia-revises-passport-fees-standard-issuance-now-costs-5000-birr",
+        "usedFor": "5,000 / 20,000 / 25,000 / 13,000"
+      },
+      {
+        "type": "secondary",
+        "title": "Capital Ethiopia: ICS faces backlash over passport fee increase",
+        "url": "https://capitalethiopia.com/2024/08/12/ics-faces-backlash-over-steep-increase-in-passport-fees-sparking-concerns-over-violation-of-freedom-of-movement/",
+        "usedFor": "fee effective date August 7, 2024"
+      }
+    ],
+    "openQuestions": [
+      "Are the fees above still current? A later article (The East African) reports new same-day and door-to-door options and higher special fees. Ask ICS on 8133 or check the booking portal.",
+      "Is the Fayda national ID now accepted or required? The official page of Feb 2025 does not mention it.",
+      "What documents apply to renewals, lost passports and children? This page covers only new passports.",
+      "Which ICS branches serve Addis Ababa, with addresses and opening hours?",
+      "What is the standard processing time?"
+    ]
+  }
+}

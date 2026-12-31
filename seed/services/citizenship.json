@@ -1,0 +1,118 @@
+{
+  "slug": "citizenship",
+  "nameEn": "Citizenship (acquiring Ethiopian nationality by naturalization)",
+  "nameAm": "ዜግነት",
+  "category": "Citizenship and immigration",
+  "status": "active",
+  "summaryEn": "A foreigner can apply to the Immigration and Citizenship Service for Ethiopian nationality by law. The application is examined by the Nationality Affairs Committee and ends with an oath of allegiance. Special rules exist for spouses of Ethiopians, adoption and outstanding contribution. Children of an Ethiopian parent are Ethiopian by descent.",
+  "summaryAm": null,
+  "requiredDocuments": [
+    {
+      "nameEn": "Application with supporting documents, submitted to the Authority (ICS)",
+      "nameAm": null,
+      "note": "Proclamation 378/2003, Article 10. A minor child's application is submitted by the parents."
+    },
+    {
+      "nameEn": "Evidence of domicile and at least four years of residence in Ethiopia before applying",
+      "nameAm": null,
+      "note": "Article 5(2)."
+    },
+    {
+      "nameEn": "Evidence of a sufficient and lawful source of income",
+      "nameAm": null,
+      "note": "Article 5(4)."
+    },
+    {
+      "nameEn": "Evidence of good character and no criminal conviction",
+      "nameAm": null,
+      "note": "Article 5(5) and 5(6). The exact form of proof is not stated in the sources found."
+    },
+    {
+      "nameEn": "Proof of release from your previous nationality, or that release is possible, or that you are stateless",
+      "nameAm": null,
+      "note": "Article 5(7)."
+    }
+  ],
+  "fees": [
+    {
+      "label": "Application fee",
+      "amountEtb": null,
+      "note": "No official fee was found. One commercial guide quotes a range but gives no source, so it is not used here."
+    }
+  ],
+  "processingTime": null,
+  "steps": [
+    {
+      "order": 1,
+      "textEn": "Check that you meet the conditions of Article 5: adult and legally capable, four years of residence, able to communicate in an Ethiopian language, lawful income, good character, no conviction, and release from your previous nationality (or stateless).",
+      "textAm": null
+    },
+    {
+      "order": 2,
+      "textEn": "Submit the application and supporting documents to the Immigration and Citizenship Service.",
+      "textAm": null
+    },
+    {
+      "order": 3,
+      "textEn": "The Nationality Affairs Committee examines the application and recommends. The Authority approves the recommendation.",
+      "textAm": null
+    },
+    {
+      "order": 4,
+      "textEn": "If approved, you appear before the Committee to take the oath of allegiance.",
+      "textAm": null
+    }
+  ],
+  "office": {
+    "nameEn": "Immigration and Citizenship Service (ICS), Nationality Affairs Committee",
+    "nameAm": "የኢሚግሬሽንና ዜግነት አገልግሎት",
+    "address": null,
+    "city": "Addis Ababa",
+    "subcity": null,
+    "location": null,
+    "hoursNote": "ICS free call line: 8133."
+  },
+  "source": {
+    "title": "Proclamation on Ethiopian Nationality No. 378/2003 (Articles 3, 5, 10, 11, 12), as quoted in IRB Canada response ETH104896.E",
+    "url": "https://www.irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=455375"
+  },
+  "lastVerified": "2026-12-18",
+  "verified": false,
+  "_research": {
+    "researchedOn": "2026-12-18",
+    "researchedBy": "AI research draft (Claude). A team member must confirm against the responsible office before setting verified to true.",
+    "confidence": {
+      "documents": "medium (derived from the legal conditions, not an official document checklist)",
+      "steps": "medium",
+      "fees": "none found",
+      "office": "medium (ICS processes applications per UNHCR summary)"
+    },
+    "sources": [
+      {
+        "type": "legal text via secondary",
+        "title": "IRB Canada ETH104896.E quoting Proclamation 378/2003",
+        "url": "https://www.irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=455375",
+        "usedFor": "Articles 3, 5, 22 text"
+      },
+      {
+        "type": "secondary",
+        "title": "UNHCR RIMAP: Nationality and facilitated naturalization",
+        "url": "https://rimap-dev.unhcr.info/node/3754",
+        "usedFor": "ICS confers nationality, Nationality Affairs Committee examines applications"
+      },
+      {
+        "type": "secondary",
+        "title": "Proclamation 378/2003 text as reproduced on a forum page",
+        "url": "https://www.expat.com/en/forum/africa/ethiopia/517085-military-education.html",
+        "usedFor": "Articles 10 and 11 wording (unofficial copy; check against the official Negarit Gazeta text)"
+      }
+    ],
+    "openQuestions": [
+      "Scope: does the team mean naturalization, citizenship by descent (proof of nationality), or the Ethiopian Origin ID? ICS lists Origin ID as a separate service. Decide and keep it consistent in the report.",
+      "What documents does ICS actually ask for at the counter? No official checklist was found.",
+      "What is the fee, and how long does the process take?",
+      "Articles 6 to 8 (spouses, adoption, outstanding contribution) are not summarized here.",
+      "What happens after the oath: which certificate or document is issued? The Article 11(3) text found was cut off."
+    ]
+  }
+}

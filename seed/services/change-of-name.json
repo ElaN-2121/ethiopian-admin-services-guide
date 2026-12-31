@@ -1,0 +1,124 @@
+{
+  "slug": "change-of-name",
+  "nameEn": "Change of name",
+  "nameAm": "የስም ለውጥ",
+  "category": "Civil registration",
+  "status": "active",
+  "summaryEn": "A real change of name needs a court decision. Under the Civil Code a court can authorise a change of family name or first name for good cause. The Addis Ababa civil registration agency only corrects small misspellings itself. After the judgment, the decision is used to correct the civil registration record and other documents.",
+  "summaryAm": null,
+  "requiredDocuments": [
+    {
+      "nameEn": "Petition to the court stating the good cause for the change",
+      "nameAm": null,
+      "note": "Civil Code of Ethiopia (1960), on change of family name and first names by the court."
+    },
+    {
+      "nameEn": "Birth certificate showing your current names",
+      "nameAm": null,
+      "note": "Listed by secondary guides. Confirm with the court."
+    },
+    {
+      "nameEn": "Valid identification (resident or Kebele ID)",
+      "nameAm": null,
+      "note": "Not listed in the sources found. Added because the registration records refer to the resident record. Confirm with the court and the CRRSA."
+    },
+    {
+      "nameEn": "Court judgment authorising the change",
+      "nameAm": null,
+      "note": "Needed afterwards to correct the CRRSA record, passport, driver's license and birth certificate."
+    }
+  ],
+  "fees": [
+    {
+      "label": "Court filing fee",
+      "amountEtb": null,
+      "note": "Not found in the sources. Ask the court registry."
+    }
+  ],
+  "processingTime": null,
+  "steps": [
+    {
+      "order": 1,
+      "textEn": "Decide whether you need a real name change or only a correction of a small misspelling. Misspellings that do not change the name in a basic way can be corrected at the civil registration agency. Any other name change needs a court decision.",
+      "textAm": null
+    },
+    {
+      "order": 2,
+      "textEn": "File a petition at the competent first instance court explaining the good cause for the change.",
+      "textAm": null
+    },
+    {
+      "order": 3,
+      "textEn": "The court decides. For a family name it must make sure the interests of third persons are not harmed by the change.",
+      "textAm": null
+    },
+    {
+      "order": 4,
+      "textEn": "Take the court decision to the woreda branch of the Civil Registration and Residency Services Agency. The old entry is crossed out and the corrected name is written according to the decision, with the court order attached.",
+      "textAm": null
+    },
+    {
+      "order": 5,
+      "textEn": "Use the court decision to update your other documents (passport, driver's license, birth certificate).",
+      "textAm": null
+    }
+  ],
+  "office": {
+    "nameEn": "First instance court (petition), then the CRRSA woreda branch office (record update)",
+    "nameAm": "የመጀመሪያ ደረጃ ፍርድ ቤት እና የሲቪል ምዝገባና የነዋሪዎች አገልግሎት ወረዳ ቅርንጫፍ",
+    "address": null,
+    "city": "Addis Ababa",
+    "subcity": null,
+    "location": null,
+    "hoursNote": null
+  },
+  "source": {
+    "title": "Addis Ababa CRRSA Directive No. 145/2023 (Article 33) and Civil Code of Ethiopia 1960",
+    "url": "https://aacrrsa.gov.et/uploads/Publication/civil-registration-of-addis-ababa-city-and-residency-services-directive-no-1452023-2024-08-02-66ac7ad990e26.pdf"
+  },
+  "lastVerified": "2026-12-18",
+  "verified": false,
+  "_research": {
+    "researchedOn": "2026-12-18",
+    "researchedBy": "AI research draft (Claude). A team member must confirm against the responsible office before setting verified to true.",
+    "confidence": {
+      "documents": "low to medium (legal basis is clear, document checklist is not)",
+      "steps": "medium (legal path is clear, court procedure details are not)",
+      "fees": "none found",
+      "office": "medium"
+    },
+    "sources": [
+      {
+        "type": "official",
+        "title": "Addis Ababa CRRSA Directive No. 145/2023, Article 33 (change of name, correction of letters)",
+        "url": "https://aacrrsa.gov.et/uploads/Publication/civil-registration-of-addis-ababa-city-and-residency-services-directive-no-1452023-2024-08-02-66ac7ad990e26.pdf",
+        "usedFor": "court decision required, record correction procedure"
+      },
+      {
+        "type": "legal text",
+        "title": "Civil Code of Ethiopia 1960 on WIPO Lex",
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/16003",
+        "usedFor": "change of family and first name by the court; correction of civil status records"
+      },
+      {
+        "type": "secondary",
+        "title": "Stebek, Ethiopian Law of Persons: Notes and Materials",
+        "url": "https://www.academia.edu/27556564/E_Stebek_2007_Ethiopian_Law_of_Persons_Notes_and_Materials",
+        "usedFor": "article numbers (family name Art. 42, first name Art. 43)"
+      },
+      {
+        "type": "secondary",
+        "title": "Wikiprocedure: Change of person name",
+        "url": "https://www.wikiprocedure.com/index.php/Ethiopia_-_Apply_for_Change_of_Person_Name_(Deed_Poll)",
+        "usedFor": "birth certificate and hearing details; the page also says there is no legal way to change a name, which conflicts with the Civil Code, so it was treated with caution"
+      }
+    ],
+    "openQuestions": [
+      "Which court exactly handles name-change petitions in Addis Ababa, and where is the registry?",
+      "What does the court require as evidence, and is a witness or newspaper notice needed?",
+      "What is the court fee and the typical duration?",
+      "Marriage and adoption name changes may follow different routes. Not covered here.",
+      "Ask a law student or the court registry before setting verified to true. This is the weakest record of the five."
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "business-registration",
+  "nameEn": "Business registration (commercial registration and business license)",
+  "nameAm": "የንግድ ምዝገባ",
+  "category": "Business and trade",
+  "status": "active",
+  "summaryEn": "To trade legally you first register in the commercial register, then obtain a business license. Registration and licensing are offered online through the e-trade portal and at the trade office or trade bureau. The documents differ for a sole proprietor and for a business organization such as a PLC.",
+  "summaryAm": null,
+  "requiredDocuments": [
+    {
+      "nameEn": "Taxpayer Identification Number (TIN) certificate",
+      "nameAm": null,
+      "note": "Needed for commercial registration."
+    },
+    {
+      "nameEn": "Valid ID card or passport of the applicant (with copies)",
+      "nameAm": null,
+      "note": "Listed by the Ministry of Trade and Regional Integration for registration services."
+    },
+    {
+      "nameEn": "Authenticated lease contract, or title deed if the applicant owns the business office",
+      "nameAm": null,
+      "note": "Sole proprietors and business organizations."
+    },
+    {
+      "nameEn": "Two photographs of the sole proprietor",
+      "nameAm": null,
+      "note": "Sole proprietors only."
+    },
+    {
+      "nameEn": "Trade name registration",
+      "nameAm": null,
+      "note": "Sole proprietors, if they want a trade name."
+    },
+    {
+      "nameEn": "Memorandum and articles of association signed at the Document Authentication and Registration Office or the Ministry",
+      "nameAm": null,
+      "note": "Business organizations only, after the registering office verifies that no other business uses the name."
+    },
+    {
+      "nameEn": "Commercial registration certificate, TIN, application form, and a certificate of competence where the sector requires one",
+      "nameAm": null,
+      "note": "For the business license step."
+    }
+  ],
+  "fees": [
+    {
+      "label": "Commercial registration service fee",
+      "amountEtb": null,
+      "note": "Payable on registration. The amount was not found in the sources."
+    },
+    {
+      "label": "Business license fee",
+      "amountEtb": null,
+      "note": "Depends on the activity. Not found."
+    },
+    {
+      "label": "Late license renewal penalty",
+      "amountEtb": 2500,
+      "note": "Proclamation 980/2016 as summarised by 2merkato (2023): 2,500 for the first month of delay, then 1,500 per month. May have changed. Confirm."
+    }
+  ],
+  "processingTime": "The Ministry of Trade and Regional Integration lists processing as online. No time limit was found.",
+  "steps": [
+    {
+      "order": 1,
+      "textEn": "Choose your form: sole proprietor or business organization (for example a PLC).",
+      "textAm": null
+    },
+    {
+      "order": 2,
+      "textEn": "Get a TIN from the tax authority.",
+      "textAm": null
+    },
+    {
+      "order": 3,
+      "textEn": "Business organizations only: get the registering office to verify the business name is free, then sign the memorandum and articles of association at the Document Authentication and Registration Office or the Ministry.",
+      "textAm": null
+    },
+    {
+      "order": 4,
+      "textEn": "Apply for commercial registration online at etrade.gov.et or in person at the Ministry of Trade and Regional Integration or the trade bureau, pay the service fee and receive the registration certificate.",
+      "textAm": null
+    },
+    {
+      "order": 5,
+      "textEn": "Apply for the business license with your registration certificate, TIN, application form and, if your sector requires it, a certificate of competence. Pay the license fee.",
+      "textAm": null
+    },
+    {
+      "order": 6,
+      "textEn": "Renew the license on time every year. Late renewal costs extra.",
+      "textAm": null
+    }
+  ],
+  "office": {
+    "nameEn": "Ministry of Trade and Regional Integration (MoTRI) or the Addis Ababa Trade Bureau, online via etrade.gov.et",
+    "nameAm": "የንግድና ቀጣናዊ ትስስር ሚኒስቴር / የአዲስ አበባ ንግድ ቢሮ",
+    "address": null,
+    "city": "Addis Ababa",
+    "subcity": null,
+    "location": null,
+    "hoursNote": "Online service at https://etrade.gov.et/"
+  },
+  "source": {
+    "title": "2merkato: Business Registration and Licensing Procedures in Ethiopia (summary of Proclamation 980/2016)",
+    "url": "https://www.2merkato.com/articles/starting-a-business/139-business-registration-and-licensing-procedures-in-ethiopia"
+  },
+  "lastVerified": "2026-12-18",
+  "verified": false,
+  "_research": {
+    "researchedOn": "2026-12-18",
+    "researchedBy": "AI research draft (Claude). A team member must confirm against the responsible office before setting verified to true.",
+    "confidence": {
+      "documents": "medium (secondary summary of the proclamation plus one official ministry page)",
+      "steps": "medium",
+      "fees": "none found for the main fees",
+      "office": "medium"
+    },
+    "sources": [
+      {
+        "type": "official",
+        "title": "MoTRI: commercial registration service category",
+        "url": "https://motri.gov.et/en/service_category/commercial-registration/view",
+        "usedFor": "TIN and ID requirements, online processing"
+      },
+      {
+        "type": "secondary",
+        "title": "2merkato: Business registration and licensing procedures (Proclamation 980/2016)",
+        "url": "https://www.2merkato.com/articles/starting-a-business/139-business-registration-and-licensing-procedures-in-ethiopia",
+        "usedFor": "requirements for sole proprietors and organizations, license steps, renewal penalties (page last updated March 2023)"
+      },
+      {
+        "type": "secondary",
+        "title": "DM Ethio Lawyers: company registration guide",
+        "url": "https://dmethiolawyers.com/company-registration-in-ethiopia-complete-guide-of-registration-process/",
+        "usedFor": "registration through the e-trade portal or the trade bureau"
+      }
+    ],
+    "openQuestions": [
+      "Which law currently applies? The 2023 summary pre-dates later changes (Commercial Code 1243/2021 and the One-Person Company). Check the official proclamation text.",
+      "What are the registration and license fees for a sole proprietor and for a PLC?",
+      "Does the Addis Ababa Trade Bureau still accept in-person applications at sub-city offices, or only online?",
+      "Renewal period: the 2023 summary says a six-month window, a 2026 guide says annual. Confirm.",
+      "Foreign investors register through the Ethiopian Investment Commission. Out of scope for this record, say so in the app."
+    ]
+  }
+}

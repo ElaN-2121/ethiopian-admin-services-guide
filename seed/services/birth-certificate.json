@@ -1,0 +1,133 @@
+{
+  "slug": "birth-certificate",
+  "nameEn": "Birth certificate (birth registration)",
+  "nameAm": "የልደት የምስክር ወረቀት",
+  "category": "Civil registration",
+  "status": "active",
+  "summaryEn": "Birth registration and the birth certificate are handled at the woreda branch office of the Addis Ababa Civil Registration and Residency Services Agency. The documents you need depend on who is registering and where the birth took place.",
+  "summaryAm": null,
+  "requiredDocuments": [
+    {
+      "nameEn": "Birth notification form from the health facility",
+      "nameAm": null,
+      "note": "If the birth took place at a health facility."
+    },
+    {
+      "nameEn": "Letter of support from the lower administration office (kebele) where you live",
+      "nameAm": null,
+      "note": "When parents register a child under 18."
+    },
+    {
+      "nameEn": "Special birth proxy (power of attorney)",
+      "nameAm": null,
+      "note": "If both parents are alive but cannot register because of force majeure: the proxy goes to the child's biological mother, or to the biological father if she cannot register."
+    },
+    {
+      "nameEn": "Legal death certificate of the deceased parent",
+      "nameAm": null,
+      "note": "If one parent has died, the living parent presents it."
+    },
+    {
+      "nameEn": "Court proof of guardianship",
+      "nameAm": null,
+      "note": "When a guardian registers the birth."
+    },
+    {
+      "nameEn": "Legal identification or proof of identity of the police or government agency",
+      "nameAm": null,
+      "note": "When an abandoned child is registered by the police or a government agency."
+    },
+    {
+      "nameEn": "Proof from a health institution",
+      "nameAm": null,
+      "note": "If the registrant is a foreign citizen. A foreign registrant must have been born in Ethiopia."
+    }
+  ],
+  "fees": [
+    {
+      "label": "Birth registration (within 90 days of birth)",
+      "amountEtb": 0,
+      "note": "The UNICEF CRVS profile for Ethiopia says registration has no fee. That source is dated. Confirm for Addis Ababa."
+    },
+    {
+      "label": "Birth certificate issuance",
+      "amountEtb": null,
+      "note": "Fees apply in most regions. The Addis Ababa amount was not found in official sources."
+    }
+  ],
+  "processingTime": null,
+  "steps": [
+    {
+      "order": 1,
+      "textEn": "Work out which case applies (health facility birth, parents registering a child under 18, guardian, abandoned child, or an adult registering their own birth) and gather the matching documents.",
+      "textAm": null
+    },
+    {
+      "order": 2,
+      "textEn": "Go to the woreda branch office of the Civil Registration and Residency Services Agency where you live.",
+      "textAm": null
+    },
+    {
+      "order": 3,
+      "textEn": "Register the birth. People aged 18 or older must register their own birth. Stillbirths are not registered.",
+      "textAm": null
+    },
+    {
+      "order": 4,
+      "textEn": "After registration you are entitled to the birth certificate. A service fee may apply.",
+      "textAm": null
+    }
+  ],
+  "office": {
+    "nameEn": "Civil Registration and Residency Services Agency (CRRSA), woreda branch office",
+    "nameAm": "የአዲስ አበባ ሲቪል ምዝገባና የነዋሪዎች አገልግሎት ኤጀንሲ ወረዳ ቅርንጫፍ",
+    "address": null,
+    "city": "Addis Ababa",
+    "subcity": null,
+    "location": null,
+    "hoursNote": null
+  },
+  "source": {
+    "title": "Addis Ababa CRRSA: Birth registration and Certificate",
+    "url": "https://aacrrsa.gov.et/directorates/services/detail/2"
+  },
+  "lastVerified": "2026-12-18",
+  "verified": false,
+  "_research": {
+    "researchedOn": "2026-12-18",
+    "researchedBy": "AI research draft (Claude). A team member must confirm against the responsible office before setting verified to true.",
+    "confidence": {
+      "documents": "high for the listed cases (official agency page)",
+      "steps": "medium (steps 3 and 4 combine the official page with secondary sources)",
+      "fees": "low (registration fee from a dated UNICEF profile, certificate fee not found)",
+      "office": "medium (type of office is official, no addresses)"
+    },
+    "sources": [
+      {
+        "type": "official",
+        "title": "Addis Ababa CRRSA: Birth registration and Certificate",
+        "url": "https://aacrrsa.gov.et/directorates/services/detail/2",
+        "usedFor": "eligibility, documents, where the service is provided"
+      },
+      {
+        "type": "secondary",
+        "title": "UNICEF DATA: CRVS, birth, marriage and death registration in Ethiopia",
+        "url": "https://data.unicef.org/crvs/ethiopia/",
+        "usedFor": "90-day registration window, no registration fee"
+      },
+      {
+        "type": "secondary",
+        "title": "Thesis: implementation of birth registration laws in Addis Ababa",
+        "url": "https://www.etelsa.org/resources/thesis/1b789982-25e8-11ed-9578-0a0027000027/4bcb954d-3735-11ed-ada3-0a0027000027.pdf",
+        "usedFor": "certificate issued on payment of the prescribed fee"
+      }
+    ],
+    "openQuestions": [
+      "What does a birth certificate cost in Addis Ababa today?",
+      "How long does issuance take, and is same-day service offered?",
+      "Which ID does the registrant need to show? The official page does not say.",
+      "Late registration (after the 90-day window) probably has extra rules. Not covered on the official page.",
+      "Woreda office addresses and hours."
+    ]
+  }
+}
