@@ -1,0 +1,20 @@
+/* Palette from design/WayPoint_ET_full_site_mockup.html (navy2 difference tracked in docs/NEEDS.md) */
+:root {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --navy: #0f1e3f;
+  --navy2: #1c2f58;
+  --sand: #cfaa7f;
+  --gold: #8a6a3f;
+  --ink: #1b2740;
+  --muted: #56627a;
+  --line: #e3dccf;
+  --ok: #1f7a4d;
+  --ok-bg: #dff3e8;
+  --warn: #9a5b00;
+  --warn-bg: #fff1d6;
+  --radius-card: 16px;
+  --shadow-card: 0 6px 24px rgba(15, 30, 63, 0.07);
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', 'Noto Sans Ethiopic', system-ui, sans-serif;
+}

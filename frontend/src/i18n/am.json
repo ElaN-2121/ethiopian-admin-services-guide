@@ -1,0 +1,30 @@
+{
+  "common": {
+    "brandName": "WayPoint ET",
+    "switchLanguage": "ቋንቋ ቀይር",
+    "placeholderNote": "የመሰረታዊ መዋቅር ቦታ ያዥ ለመንገድ:"
+  },
+  "routes": {
+    "home": "መነሻ",
+    "services": "የመንግስት አገልግሎቶች",
+    "serviceDetail": "የአገልግሎት ዝርዝር",
+    "plans": "እቅድዎን ይምረጡ",
+    "help": "እገዛ",
+    "login": "ይግቡ",
+    "register": "መለያ ይፍጠሩ",
+    "account": "የመለያ መነሻ",
+    "profile": "የእኔ መገለጫ",
+    "request": "እገዛ ይጠይቁ",
+    "requests": "የእኔ ጥያቄዎች",
+    "confirmed": "ተረጋግጧል",
+    "handlerApply": "ጉዳይ አስፈጻሚ ይሁኑ",
+    "handler": "የጉዳይ አስፈጻሚ መነሻ",
+    "handlerCase": "የጉዳይ ዝርዝር",
+    "admin": "የአስተዳዳሪ ዳሽቦርድ",
+    "adminService": "አገልግሎት ያክሉ ወይም ያስተካክሉ",
+    "adminApplications": "የጉዳይ አስፈጻሚ ማመልከቻዎች",
+    "adminRequests": "የጥያቄ አስተዳደር",
+    "adminModeration": "ደረጃዎች እና አስተያየቶች",
+    "notFound": "ገጹ አልተገኘም"
+  }
+}
