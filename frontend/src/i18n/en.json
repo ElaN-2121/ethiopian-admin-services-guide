@@ -1,0 +1,30 @@
+{
+  "common": {
+    "brandName": "WayPoint ET",
+    "switchLanguage": "Switch language",
+    "placeholderNote": "Foundation placeholder for route:"
+  },
+  "routes": {
+    "home": "Home",
+    "services": "Government services",
+    "serviceDetail": "Service details",
+    "plans": "Choose your plan",
+    "help": "Help us improve",
+    "login": "Log in",
+    "register": "Create account",
+    "account": "Account home",
+    "profile": "My profile",
+    "request": "Get a helping hand",
+    "requests": "My requests",
+    "confirmed": "All set",
+    "handlerApply": "Become a case handler",
+    "handler": "Case handler home",
+    "handlerCase": "Case details",
+    "admin": "Admin dashboard",
+    "adminService": "Add or edit service",
+    "adminApplications": "Handler applications",
+    "adminRequests": "Request management",
+    "adminModeration": "Ratings and comments",
+    "notFound": "Page not found"
+  }
+}
