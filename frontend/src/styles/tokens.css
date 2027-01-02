@@ -1,20 +1,119 @@
-/* Palette from design/WayPoint_ET_full_site_mockup.html (navy2 difference tracked in docs/NEEDS.md) */
+/* Design tokens copied from design/WayPoint_ET_full_site_mockup.html.
+ * Where PART0.md and the mockup differ (e.g. --navy2), the mockup wins.
+ */
 :root {
+  /* Brand & surface palette */
   --bg: #ffffff;
+  --cream: #ffffff;
   --card: #ffffff;
   --navy: #0f1e3f;
+  --navy-deep: #091330;
   --navy2: #1c2f58;
+  --navy-hero-a: #16295a;
+  --navy-hero-b: #1c3a6b;
+  --navy-glow: #2f538f;
+  --navy-tile-end: #2a4580;
+
+  /* Warm accents */
   --sand: #cfaa7f;
+  --sand-light: #e8c99a;
+  --sand-mid: #b8905a;
+  --sand-soft: #efe8da;
+  --sand-border: #cdb894;
   --gold: #8a6a3f;
+
+  /* Text & borders */
   --ink: #1b2740;
   --muted: #56627a;
+  --mute: #56627a;
+  --ink-on-dark: #d6dcea;
+  --ink-on-dark-muted: #cfd6e6;
+  --ink-on-dark-soft: #cdd5e8;
+  --ink-disabled: #6b6558;
+  --ink-subtle: #9aa3b5;
   --line: #e3dccf;
+  --line-input: #cfd5e2;
+  --line-on-dark: rgba(255, 255, 255, 0.2);
+
+  /* Subtle surfaces */
+  --surface-subtle: #f1f3f8;
+  --surface-cool: #f7f9fc;
+  --surface-soon: #fafafa;
+  --surface-soon-ico: #cfc6b4;
+  --surface-lock: #fffaf0;
+  --surface-drop: #fffdf8;
+  --surface-drop-hover: #fff6e6;
+  --surface-glass: rgba(255, 255, 255, 0.15);
+
+  /* Semantic status colours */
   --ok: #1f7a4d;
   --ok-bg: #dff3e8;
   --warn: #9a5b00;
   --warn-bg: #fff1d6;
-  --radius-card: 16px;
-  --shadow-card: 0 6px 24px rgba(15, 30, 63, 0.07);
+  --demo: #1c2f58;
+  --demo-bg: #e4e9f5;
+  --danger: #b3261e;
+  --danger-hover: #931d17;
+  --danger-bg: #fbeaea;
+  --focus: #e0a12e;
+
+  /* Category accents */
+  --cat-id: #cfaa7f;
+  --cat-civil: #1b7f86;
+  --cat-biz: #7a5bd0;
+
+  /* Typography */
   --font-display: 'Fraunces', Georgia, serif;
   --font-body: 'Inter', 'Noto Sans Ethiopic', system-ui, sans-serif;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-body: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 22px;
+  --text-3xl: 28px;
+  --text-4xl: 32px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-card: 16px;
+  --radius-xl: 22px;
+  --radius-hero: 26px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 30, 63, 0.05);
+  --shadow-card: 0 6px 24px rgba(15, 30, 63, 0.07);
+  --shadow-tile: 0 6px 18px rgba(15, 30, 63, 0.07);
+  --shadow-header: 0 8px 24px rgba(15, 30, 63, 0.1);
+  --shadow-btn: 0 10px 20px rgba(15, 30, 63, 0.2);
+  --shadow-tile-hover: 0 14px 30px rgba(15, 30, 63, 0.15);
+  --shadow-card-hover: 0 16px 36px rgba(15, 30, 63, 0.16);
+  --shadow-plan-feat: 0 18px 40px rgba(15, 30, 63, 0.15);
+  --shadow-focus-input: 0 0 0 4px rgba(15, 30, 63, 0.12);
+
+  /* Layout */
+  --wrap-max: 1120px;
+  --app-max: 1240px;
+  --sidebar-width: 230px;
+  --header-height: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.3, 1.6, 0.5, 1);
+  --dur-fast: 150ms;
+  --dur-base: 250ms;
+  --dur-slow: 600ms;
+
+  /* Z-index layers */
+  --z-header: 40;
+  --z-nav: 50;
+  --z-toast: 80;
+  --z-skip: 99;
+  --z-splash: 999;
 }

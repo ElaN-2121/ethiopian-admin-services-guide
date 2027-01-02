@@ -1,41 +1,6 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+@import './base.css';
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 16px;
-  line-height: 1.55;
-}
-
-h1,
-h2,
-h3 {
-  font-family: var(--font-display);
-  color: var(--navy);
-  margin: 0;
-  line-height: 1.2;
-}
-
-:focus-visible {
-  outline: 3px solid #e0a12e;
-  outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
+/* Legacy scaffold classes kept temporarily until Stage 3/4 swaps PlaceholderPage. */
 .wp-shell {
   min-height: 100vh;
   display: flex;
@@ -47,7 +12,7 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  max-width: 1120px;
+  max-width: var(--wrap-max);
   width: 100%;
   margin: 0 auto;
   padding: 16px 20px;
@@ -76,7 +41,7 @@ h3 {
   border: 1px solid var(--line);
   background: var(--bg);
   color: var(--navy);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   padding: 6px 14px;
   font: inherit;
   font-size: 14px;
@@ -84,7 +49,7 @@ h3 {
 }
 
 .wp-main {
-  max-width: 1120px;
+  max-width: var(--wrap-max);
   width: 100%;
   margin: 0 auto;
   padding: 32px 20px;
