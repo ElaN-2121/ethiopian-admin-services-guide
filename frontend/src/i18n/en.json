@@ -2,7 +2,63 @@
   "common": {
     "brandName": "WayPoint ET",
     "switchLanguage": "Switch language",
-    "placeholderNote": "Foundation placeholder for route:"
+    "skipToContent": "Skip to content",
+    "placeholderNote": "Foundation placeholder for route:",
+    "demoBadge": "Demo data",
+    "draftBadge": "Draft",
+    "verifiedBadge": "Verified",
+    "soonBadge": "Soon"
+  },
+  "nav": {
+    "mainAria": "Main",
+    "home": "Home",
+    "services": "Services",
+    "plans": "Plans",
+    "help": "Help",
+    "login": "Log in",
+    "register": "Create account",
+    "logout": "Log out",
+    "menu": "Menu",
+    "accountMenu": "Account menu",
+    "handlerArea": "Handler area",
+    "adminArea": "Admin"
+  },
+  "footer": {
+    "tagline": "Documents, fees, steps and offices for Ethiopian government services. Prototype with demo data where labelled.",
+    "services": "Services",
+    "passport": "Passport",
+    "allServices": "All services",
+    "plans": "Plans",
+    "comparePlans": "Basic and Premium",
+    "help": "Help",
+    "reportError": "Report an error",
+    "requestService": "Request a service",
+    "copyright": "© 2026 WayPoint ET · SECT-4231 course prototype",
+    "legal": "Privacy · Terms"
+  },
+  "sidebar": {
+    "user": {
+      "aria": "Account navigation",
+      "home": "Home",
+      "services": "Services",
+      "requests": "My requests",
+      "request": "Get help",
+      "profile": "Profile"
+    },
+    "handler": {
+      "aria": "Handler navigation",
+      "home": "Home",
+      "case": "Case details",
+      "apply": "My application"
+    },
+    "admin": {
+      "aria": "Admin navigation",
+      "dashboard": "Dashboard",
+      "services": "Services",
+      "applications": "Handler applications",
+      "requests": "Requests",
+      "moderation": "Moderation"
+    }
   },
   "routes": {
     "home": "Home",
@@ -25,6 +81,18 @@
     "adminApplications": "Handler applications",
     "adminRequests": "Request management",
     "adminModeration": "Ratings and comments",
+    "styleguide": "Design system styleguide",
     "notFound": "Page not found"
+  },
+  "serviceLabels": {
+    "passport": "Passport",
+    "source": "Source",
+    "checked": "Last checked",
+    "docs": "Required documents",
+    "steps": "Steps",
+    "fees": "Fees",
+    "glance": "At a glance",
+    "office": "Office",
+    "premium": "Premium"
   }
 }

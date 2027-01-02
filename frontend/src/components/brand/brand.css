@@ -1,0 +1,116 @@
+/* Brand component styles: PinLogo, Divider (tibeb), EthiopiaMap */
+
+.wp-pin-logo {
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.wp-logo-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--navy);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.wp-logo-mark b {
+  color: var(--gold);
+}
+
+.wp-logo-mark--light {
+  color: #ffffff;
+}
+
+.wp-logo-mark--light b {
+  color: var(--sand);
+}
+
+/* Gold diamond tibeb divider with slow light sweep (no diagonal stripes) */
+.wp-tibeb {
+  height: 14px;
+  width: 100%;
+  background: var(--navy)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12'%3E%3Cpath d='M14 1l6 5-6 5-6-5z' fill='none' stroke='%23CFAA7F' stroke-width='1.4'/%3E%3Ccircle cx='14' cy='6' r='1.3' fill='%23CFAA7F'/%3E%3C/svg%3E")
+    repeat-x center;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(207, 170, 127, 0.4);
+}
+
+.wp-tibeb::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 22%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: wp-sweep 6s ease-in-out infinite;
+}
+
+/* Glowing Ethiopia map outline reused from mockup */
+.wp-eth-map {
+  display: block;
+  overflow: visible;
+}
+
+.wp-eth-map__fill {
+  opacity: 1;
+}
+
+.wp-eth-map__glow {
+  fill: none;
+  stroke: var(--sand);
+  stroke-width: 10;
+  opacity: 0.5;
+  animation: wp-map-glow 4s ease-in-out infinite alternate;
+}
+
+.wp-eth-map__line {
+  fill: none;
+  stroke: var(--sand-light);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.wp-eth-map__route {
+  fill: none;
+  stroke: #ffffff;
+  stroke-opacity: 0.8;
+  stroke-width: 2.5;
+  stroke-dasharray: 2 9;
+  stroke-linecap: round;
+  animation: wp-flow 1.4s linear infinite;
+}
+
+.wp-eth-map__stop {
+  fill: var(--sand);
+  stroke: #ffffff;
+  stroke-width: 3;
+}
+
+.wp-eth-map__label {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  fill: #ffffff;
+}
+
+.wp-eth-map__ring {
+  fill: none;
+  stroke: var(--sand);
+  stroke-width: 2.5;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wp-ping 3s ease-out infinite;
+}
+
+.wp-eth-map__pin {
+  filter: drop-shadow(0 0 12px var(--sand));
+  animation: wp-bob 3s ease-in-out infinite;
+}
