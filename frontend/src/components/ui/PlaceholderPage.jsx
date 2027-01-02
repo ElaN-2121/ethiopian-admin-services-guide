@@ -1,43 +1,38 @@
-import { MapPin, Languages } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { Link } from 'react-router-dom';
+import { AppShell } from '../layout/AppShell.jsx';
+import { Breadcrumb } from '../layout/Breadcrumb.jsx';
+import { Card } from './Card.jsx';
+import { Chip } from './Chip.jsx';
 
-export function PlaceholderPage({ titleKey, path }) {
-  const { t, i18n } = useTranslation();
-
-  const toggleLanguage = () => {
-    const nextLang = i18n.language === 'am' ? 'en' : 'am';
-    i18n.changeLanguage(nextLang);
-    document.documentElement.lang = nextLang;
-  };
+/**
+ * Temporary placeholder rendered inside the real AppShell so every mockup route
+ * can be inspected with working navigation, sidebar, language toggle, and footer.
+ */
+export function PlaceholderPage({ titleKey, path, area }) {
+  const { t } = useTranslation();
+  const title = t(titleKey);
 
   return (
-    <div className="wp-shell">
-      <header className="wp-header">
-        <Link to="/" className="wp-brand">
-          <MapPin size={20} strokeWidth={1.75} aria-hidden="true" />
-          <span>
-            WayPoint <strong>ET</strong>
-          </span>
-        </Link>
-        <button
-          type="button"
-          className="wp-lang-btn"
-          onClick={toggleLanguage}
-          aria-label={t('common.switchLanguage')}
-        >
-          <Languages size={16} strokeWidth={1.75} aria-hidden="true" />
-          <span>{i18n.language === 'am' ? 'English' : 'አማርኛ'}</span>
-        </button>
-      </header>
-      <main id="main" className="wp-main">
-        <section className="wp-card">
-          <h1>{t(titleKey)}</h1>
-          <p className="wp-muted">
+    <AppShell area={area}>
+      <div className={area ? undefined : 'wrap'} style={{ paddingBottom: 32 }}>
+        {path !== '/' && (
+          <Breadcrumb
+            items={[
+              { label: t('nav.home'), to: '/' },
+              { label: title },
+            ]}
+          />
+        )}
+        <Card className="pg-enter" style={path === '/' ? { marginTop: 24 } : undefined}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
+            <h1>{title}</h1>
+            <Chip variant="warn">{t('common.draftBadge')}</Chip>
+          </div>
+          <p className="wp-note">
             {t('common.placeholderNote')} <code>{path}</code>
           </p>
-        </section>
-      </main>
-    </div>
+        </Card>
+      </div>
+    </AppShell>
   );
 }

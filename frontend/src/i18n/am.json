@@ -2,7 +2,63 @@
   "common": {
     "brandName": "WayPoint ET",
     "switchLanguage": "ቋንቋ ቀይር",
-    "placeholderNote": "የመሰረታዊ መዋቅር ቦታ ያዥ ለመንገድ:"
+    "skipToContent": "ወደ ዋናው ይዘት ይለፉ",
+    "placeholderNote": "የመሰረታዊ መዋቅር ቦታ ያዥ ለመንገድ:",
+    "demoBadge": "የሙከራ መረጃ",
+    "draftBadge": "ረቂቅ",
+    "verifiedBadge": "የተረጋገጠ",
+    "soonBadge": "በቅርቡ"
+  },
+  "nav": {
+    "mainAria": "ዋና ማውጫ",
+    "home": "መነሻ",
+    "services": "አገልግሎቶች",
+    "plans": "እቅዶች",
+    "help": "እገዛ",
+    "login": "ይግቡ",
+    "register": "መለያ ይፍጠሩ",
+    "logout": "ውጣ",
+    "menu": "ምናሌ",
+    "accountMenu": "የመለያ ምናሌ",
+    "handlerArea": "የጉዳይ አስፈጻሚ ክፍል",
+    "adminArea": "አስተዳዳሪ"
+  },
+  "footer": {
+    "tagline": "ለኢትዮጵያ የመንግስት አገልግሎቶች የሚያስፈልጉ ሰነዶች፣ ክፍያዎች፣ ደረጃዎች እና ቢሮዎች። ምልክት የተደረገባቸው የሙከራ መረጃዎች ናቸው።",
+    "services": "አገልግሎቶች",
+    "passport": "ፓስፖርት",
+    "allServices": "ሁሉም አገልግሎቶች",
+    "plans": "እቅዶች",
+    "comparePlans": "መሰረታዊ እና ፕሪሚየም",
+    "help": "እገዛ",
+    "reportError": "ስህተት ያሳውቁ",
+    "requestService": "አገልግሎት ይጠይቁ",
+    "copyright": "© 2026 WayPoint ET · SECT-4231 የኮርስ ፕሮቶታይፕ",
+    "legal": "ግላዊነት · ደንቦች"
+  },
+  "sidebar": {
+    "user": {
+      "aria": "የመለያ ማውጫ",
+      "home": "መነሻ",
+      "services": "አገልግሎቶች",
+      "requests": "የእኔ ጥያቄዎች",
+      "request": "እገዛ ይጠይቁ",
+      "profile": "መገለጫ"
+    },
+    "handler": {
+      "aria": "የጉዳይ አስፈጻሚ ማውጫ",
+      "home": "መነሻ",
+      "case": "የጉዳይ ዝርዝር",
+      "apply": "የእኔ ማመልከቻ"
+    },
+    "admin": {
+      "aria": "የአስተዳዳሪ ማውጫ",
+      "dashboard": "ዳሽቦርድ",
+      "services": "አገልግሎቶች",
+      "applications": "የጉዳይ አስፈጻሚ ማመልከቻዎች",
+      "requests": "ጥያቄዎች",
+      "moderation": "ቁጥጥር"
+    }
   },
   "routes": {
     "home": "መነሻ",
@@ -25,6 +81,18 @@
     "adminApplications": "የጉዳይ አስፈጻሚ ማመልከቻዎች",
     "adminRequests": "የጥያቄ አስተዳደር",
     "adminModeration": "ደረጃዎች እና አስተያየቶች",
+    "styleguide": "የዲዛይን ስርዓት መመሪያ",
     "notFound": "ገጹ አልተገኘም"
+  },
+  "serviceLabels": {
+    "passport": "ፓስፖርት",
+    "source": "ምንጭ",
+    "checked": "የመጨረሻ ማረጋገጫ",
+    "docs": "የሚያስፈልጉ ሰነዶች",
+    "steps": "ደረጃዎች",
+    "fees": "ክፍያ",
+    "glance": "በአጭሩ",
+    "office": "ቢሮ",
+    "premium": "ፕሪሚየም"
   }
 }
