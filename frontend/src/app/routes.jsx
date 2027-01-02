@@ -1,4 +1,5 @@
 import { PlaceholderPage } from '../components/ui/PlaceholderPage.jsx';
+import { StyleguidePage } from './StyleguidePage.jsx';
 
 // Each page owner replaces only their own route line below.
 export const routes = [
@@ -8,6 +9,7 @@ export const routes = [
   { path: '/service/:slug', element: <PlaceholderPage titleKey="routes.serviceDetail" path="/service/:slug" /> },
   { path: '/plans', element: <PlaceholderPage titleKey="routes.plans" path="/plans" /> },
   { path: '/help', element: <PlaceholderPage titleKey="routes.help" path="/help" /> },
+  { path: '/styleguide', element: <StyleguidePage /> },
 
   // Auth
   { path: '/login', element: <PlaceholderPage titleKey="routes.login" path="/login" /> },

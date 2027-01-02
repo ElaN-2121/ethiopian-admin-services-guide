@@ -1,17 +1,13 @@
+import { forwardRef } from 'react';
 import './ui.css';
 
 /**
  * White surface card with line border, 16px radius, and soft navy shadow.
  */
-export function Card({
-  as: Tag = 'div',
-  interactive = false,
-  dashed = false,
-  accent,
-  className,
-  children,
-  ...rest
-}) {
+export const Card = forwardRef(function Card(
+  { as: Tag = 'div', interactive = false, dashed = false, accent, className, children, ...rest },
+  ref,
+) {
   const classes = [
     'wp-ui-card',
     interactive && 'wp-ui-card--interactive',
@@ -23,8 +19,8 @@ export function Card({
     .join(' ');
 
   return (
-    <Tag className={classes} {...rest}>
+    <Tag ref={ref} className={classes} {...rest}>
       {children}
     </Tag>
   );
-}
+});

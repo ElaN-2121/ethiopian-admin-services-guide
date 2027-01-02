@@ -127,7 +127,7 @@ export function SiteHeader({ user = null, onLogout }) {
             );
           })}
 
-          {!user && (
+          {!user && mobileOpen && (
             <div className="wp-mobile-auth">
               <Link to="/login" className="wp-nav__link">
                 {t('nav.login', { defaultValue: 'Log in' })}
